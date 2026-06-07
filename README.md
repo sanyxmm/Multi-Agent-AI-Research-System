@@ -15,6 +15,7 @@ The system comprises four coordinated agents operating within a pipeline framewo
 
 ## System Requirements
 
+
 - Python 3.8 or higher
 - Mistral AI API key
 - Tavily Search API key
